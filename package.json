@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-reasoning-effort",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH Web 设置页插件：为通过「模型」页接入的第三方模型（llm-pi-ai 提供方）配置推理等级（reasoningEfforts），使输入框的模型选择器出现可调整的「推理等级」菜单。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}

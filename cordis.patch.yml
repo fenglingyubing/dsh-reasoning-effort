@@ -1,0 +1,6 @@
+# dsh-plugin-reasoning-effort bundle patch:
+# mounts the settings page that owns per-model reasoning-effort
+# configuration for llm-pi-ai provider routes.
+- insert:
+    - id: ui-reasoning-effort
+      name: 'dsh-plugin-reasoning-effort'
